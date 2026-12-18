@@ -1,0 +1,6 @@
+{
+  "name": "تبدیل‌یار",
+  "description": "مبدل جامع و کاملاً آفلاین ویدیو، صدا، تصویر، PDF و تبدیل گفتار فارسی به متن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

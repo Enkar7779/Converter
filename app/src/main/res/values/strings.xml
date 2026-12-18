@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">تبدیل‌یار</string>
+    <string name="app_subtitle">مبدل جامع و کاملاً آفلاین</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_pro">نسخه پرو</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="cd_hero_banner">تصویر معرفی مبدل جامع آفلاین تبدیل‌یار</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_share">اشتراک‌گذاری فایل</string>
+    <string name="cd_open_file">باز کردن فایل</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_mic">شروع یا توقف ضبط صدا</string>
+    <string name="cd_copy">کپی متن</string>
+</resources>
